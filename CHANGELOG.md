@@ -5,6 +5,13 @@ All notable changes are documented here. The project follows
 
 ## [Unreleased]
 
+### Changed
+
+- Cloudflare Workers: signing in an MCP client on another device no longer signs out the
+  same client elsewhere, and clients that publish their metadata at a URL stay signed in
+  while that URL is briefly unavailable. Both come from updating
+  `@cloudflare/workers-oauth-provider` to 1.5.0.
+
 ### Fixed
 
 - A cache write that fails (for example at Workers KV's daily write limit) no longer
